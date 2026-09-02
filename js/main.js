@@ -13,6 +13,6 @@
     var subject = encodeURIComponent('EquiCore Enquiry from ' + name + (org ? ' – ' + org : ''));
     var body = encodeURIComponent('Name: ' + name + '\nOrganisation: ' + org + '\nEmail: ' + email + '\n\nMessage:\n' + message);
 
-    window.location.href = 'mailto:vrv.gupta@gmail.com?subject=' + subject + '&body=' + body;
+    window.location.href = 'mailto:equicorepractice@gmail.com?subject=' + subject + '&body=' + body;
   });
 })();

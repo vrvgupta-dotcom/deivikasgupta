@@ -100,6 +100,7 @@ img { display: block; max-width: 100%; }
   text-wrap: pretty;
 }
 .body-copy--wide { max-width: 780px; margin: 0 auto; }
+.body-copy--stacked { margin-bottom: 32px; }
 
 /* Buttons */
 .btn {
@@ -198,6 +199,41 @@ img { display: block; max-width: 100%; }
   line-height: 1.75;
   color: rgba(248,245,239,0.75);
   text-wrap: pretty;
+}
+
+/* STATS STRIP */
+.stats-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+  margin: 48px auto 0;
+  max-width: 680px;
+  border: 1px solid rgba(26,42,74,0.12);
+  list-style: none;
+}
+.stats-strip__item {
+  flex: 1 1 160px;
+  padding: 28px 20px;
+  text-align: center;
+  border-right: 1px solid rgba(26,42,74,0.1);
+}
+.stats-strip__item:last-child { border-right: none; }
+.stats-strip__number {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.stats-strip__number--gold { color: var(--gold); }
+.stats-strip__label {
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6a7a8a;
+  margin-top: 4px;
 }
 
 /* DIFFERENTIATORS */
