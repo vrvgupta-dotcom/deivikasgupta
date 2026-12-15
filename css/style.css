@@ -101,6 +101,7 @@ img { display: block; max-width: 100%; }
 }
 .body-copy--wide { max-width: 780px; margin: 0 auto; }
 .body-copy--stacked { margin-bottom: 32px; }
+.body-copy--on-navy { color: rgba(248,245,239,0.75); margin-top: -16px; }
 
 /* Buttons */
 .btn {
@@ -146,7 +147,6 @@ img { display: block; max-width: 100%; }
   animation: fadeUp 0.7s ease both;
 }
 .hero__inner { max-width: 800px; margin: 0 auto; }
-.hero__logo { width: min(440px, 90%); height: auto; margin: 0 auto 20px; }
 .hero__headline {
   font-family: var(--font-serif);
   font-size: clamp(32px, 5vw, 58px);
@@ -328,6 +328,17 @@ img { display: block; max-width: 100%; }
 .field__input--textarea { resize: vertical; }
 .contact-form .btn { align-self: flex-start; }
 
+.form-status {
+  border: 1px solid rgba(201,168,76,0.5);
+  padding: 40px 28px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.form-status:focus { outline: 2px solid var(--gold); outline-offset: 4px; }
+.form-status__title { font-family: var(--font-serif); font-size: 26px; color: var(--gold); margin-bottom: 10px; }
+.form-status__body { font-family: var(--font-sans); font-size: 16px; font-weight: 300; line-height: 1.7; color: rgba(248,245,239,0.8); }
+.form-status__body a { color: var(--gold); }
+
 .contact-details {
   display: flex;
   flex-wrap: wrap;
@@ -389,3 +400,6 @@ img { display: block; max-width: 100%; }
   .hero { padding: 64px 24px 56px; }
   .contact-form__row { grid-template-columns: 1fr; }
 }
+
+/* Keep the hidden attribute authoritative over display rules (form / confirmation swap). */
+[hidden] { display: none !important; }

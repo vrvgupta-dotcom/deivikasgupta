@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EquiCore Consulting — Strategy · Governance · Inclusion</title>
-<meta name="description" content="DEI and accessibility leadership work for corporate teams and academic institutions — grounded in lived experience, human-rights frameworks, and organisational systems design.">
+<title>EquiCore — DEI &amp; Accessibility Leadership for Organisations and Universities</title>
+<meta name="description" content="EquiCore delivers DEI and accessibility leadership programmes, audits and advisory for corporate teams, universities and institutions, grounded in lived experience of disability and India's Rights of Persons with Disabilities Act.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
   <div class="nav__brand">
     <img src="images/equicore-logo-navy-card.png" alt="EquiCore Consulting" class="nav__logo" width="1372" height="571">
   </div>
-  <a href="mailto:equicorepractice@gmail.com" class="btn btn--gold">Start a Conversation</a>
+  <a href="mailto:hello@vikasgupta.world" class="btn btn--gold">Start a Conversation</a>
 </nav>
 
 <main id="main">
@@ -27,11 +27,10 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero__inner">
-      <img src="images/equicore-logo-navy-card.png" alt="EquiCore Consulting — Strategy · Governance · Inclusion" class="hero__logo" width="1372" height="571">
       <p class="eyebrow eyebrow--hero">Strategy · Governance · Inclusion</p>
       <h1 class="hero__headline">Building Inclusive, Equitable &amp; High-Performing Workplaces</h1>
       <p class="hero__subhead">DEI and accessibility leadership work for corporate teams and academic institutions — grounded in lived experience, human-rights frameworks, and organisational systems design.</p>
-      <a href="mailto:equicorepractice@gmail.com" class="btn btn--gold btn--large">Start a Conversation</a>
+      <a href="mailto:hello@vikasgupta.world" class="btn btn--gold btn--large">Start a Conversation</a>
     </div>
   </section>
 
@@ -50,8 +49,8 @@
   <section class="section section--navy">
     <div class="container">
       <div class="center section-head">
-        <p class="eyebrow">Services</p>
-        <h2 class="heading heading--on-navy">Where we work</h2>
+        <h2 class="heading heading--on-navy">Services</h2>
+        <p class="body-copy body-copy--on-navy">Where we work: four areas of practice with leadership teams and institutions.</p>
       </div>
       <div class="card-grid">
         <div class="card">
@@ -97,6 +96,7 @@
             <p class="stats-strip__label">Yrs Board &amp; AI Governance</p>
           </li>
           <li class="stats-strip__item">
+            <!-- TODO(owner): "UN Policy Contributor" is vague. Which UN body, what contribution, and when? Left unchanged until confirmed. -->
             <p class="stats-strip__number stats-strip__number--gold">UN</p>
             <p class="stats-strip__label">Policy Contributor</p>
           </li>
@@ -158,7 +158,7 @@
       <p class="eyebrow">Get in Touch</p>
       <h2 class="heading heading--on-navy">Start a Conversation</h2>
 
-      <form id="contact-form" class="contact-form" novalidate>
+      <form id="contact-form" class="contact-form" action="mailto:hello@vikasgupta.world" method="post" enctype="text/plain" novalidate>
         <div class="contact-form__row">
           <div class="field">
             <label for="name" class="field__label">Name</label>
@@ -171,7 +171,7 @@
         </div>
         <div class="field">
           <label for="email" class="field__label">Email</label>
-          <input id="email" type="email" name="email" autocomplete="email" class="field__input" placeholder="your@email.com">
+          <input id="email" type="email" name="email" autocomplete="email" class="field__input" placeholder="Your email address">
         </div>
         <div class="field">
           <label for="message" class="field__label">Message</label>
@@ -180,10 +180,14 @@
         <button type="submit" class="btn btn--gold">Send Message</button>
       </form>
 
+      <!-- Shown after the form is submitted (js/main.js). -->
+      <div id="form-status" class="form-status" role="status" hidden>
+        <p class="form-status__title">Thank you — your message is ready to send.</p>
+        <p class="form-status__body">Your email app should now open with your note addressed to hello@vikasgupta.world. If it doesn't, write to <a href="mailto:hello@vikasgupta.world">hello@vikasgupta.world</a> directly.</p>
+      </div>
+
       <div class="contact-details">
-        <a href="mailto:equicorepractice@gmail.com" class="contact-details__link">equicorepractice@gmail.com</a>
-        <span class="contact-details__sep" aria-hidden="true">·</span>
-        <a href="tel:+919212201149" class="contact-details__link">+91 92122 01149</a>
+        <a href="mailto:hello@vikasgupta.world" class="contact-details__link">hello@vikasgupta.world</a>
       </div>
 
       <p class="closing-line">&#8220;Equity belongs at the core — not at the margins.&#8221;</p>
